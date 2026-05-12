@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SecureVaultCpp (Encryptor & Descryptor)
 
 This project is a file encryptor and decryptor implemented in C++. It allows you to encrypt and decrypt files using multiple threads for improved performance.
@@ -63,3 +64,6 @@ Please note that this project requires a C++ compiler and the pthread library to
 
 ![image](https://github.com/anujagrawal699/Parallel-File-Encryptor-Decryptor/assets/121146661/12ea1d29-d8b8-4319-8e14-ceb6ca3af0cd)
 
+=======
+# SecureVaultCPP
+>>>>>>> 017a24d3b61aae9b8e78efa71f92ae63c02c246d
